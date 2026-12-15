@@ -1,0 +1,22 @@
+project_id = "your-project-ref"
+
+[functions.chat-assistant]
+verify_jwt = false
+
+[functions.chat-editor]
+verify_jwt = false
+
+[functions.cbr-predict]
+verify_jwt = false
+
+[functions.train-weights]
+verify_jwt = false
+
+[functions.generate-cbr-model]
+verify_jwt = false
+
+[functions.calculate-sub-profile-values]
+verify_jwt = false
+
+[functions.dynamic-subprofile]
+verify_jwt = false
