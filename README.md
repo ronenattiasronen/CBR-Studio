@@ -141,8 +141,8 @@ Deleting a model cascades to everything that belongs to it.
 Requirements: Node.js 20+ and a Supabase project.
 
 ```sh
-git clone https://github.com/ronenattiasronen/cbr-studio.git
-cd cbr-studio
+git clone https://github.com/ronenattiasronen/CBR-Studio.git
+cd CBR-Studio
 npm install
 cp .env.example .env   # fill in your Supabase project URL and anon key
 npm run dev            # http://localhost:8080
