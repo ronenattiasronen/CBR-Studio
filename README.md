@@ -10,7 +10,7 @@ You name a decision you want to automate, such as "is this real-estate lead wort
 
 ## Why case-based reasoning
 
-Many business decisions, such as lead qualification, claim approval or tenant screening, have few historical examples and need answers people can explain. CBR handles both. It works the way an experienced professional does: find the past cases most like this one and reuse what happened in them. It needs no training run and no large dataset, and a prediction can always be explained as "these clients looked most like this one."
+Many business decisions, such as lead qualification, claim approval or tenant screening, have few historical examples and need answers people can explain. CBR handles both. It is an instance-based machine-learning method, in the same family as k-nearest neighbours, and it works the way an experienced professional does: find the past cases most like this one and reuse what happened in them. It learns from every stored case instead of a training run, so it needs no large dataset, and a prediction can always be explained as "these clients looked most like this one."
 
 ## Features
 
